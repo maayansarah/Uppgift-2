@@ -28,7 +28,7 @@ h1,
 h2,
 h3 {
   font-family: "Archivo", sans-serif;
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   color: #f8fafc;
   line-height: 1.2;
@@ -77,14 +77,14 @@ header {
   background-color: #0c4a6e;
   color: #f8fafc;
   padding: 1.2rem 0;
-  font-weight: 600;
+  font-weight: 400;
   font-size: 1rem;
   border-bottom: 1px solid #38bdf8;
 }
 
 header p {
   font-family: "Archivo", sans-serif;
-  font-weight: 700;
+  font-weight: 400;
   font-size: 1rem;
   letter-spacing: 0.05rem;
   max-width: 65ch;
@@ -96,7 +96,7 @@ header p {
 /* intro */
 .intro {
   font-size: 1.3rem;
-  font-weight: 600;
+  font-weight: 400;
   color: #f8fafc;
   line-height: 1.5;
   margin-bottom: 2rem;
@@ -117,7 +117,7 @@ blockquote cite {
   font-style: normal;
   display: block;
   margin-top: 0.7rem;
-  font-weight: 600;
+  font-weight: 400;
   font-size: 1rem;
   color: #93c5fd;
 }
