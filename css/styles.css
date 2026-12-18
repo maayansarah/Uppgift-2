@@ -36,7 +36,7 @@ h3 {
 
 h1 {
   font-size: 2.2rem;
-  margin-top: 1.5rem;
+  margin-top: 2.5rem;
   margin-bottom: 1rem;
 }
 
@@ -96,7 +96,7 @@ header p {
 /* intro */
 .intro {
   font-size: 1.3rem;
-  font-weight: 400;
+  font-weight: 600;
   color: #f8fafc;
   line-height: 1.5;
   margin-bottom: 2rem;
@@ -185,6 +185,7 @@ footer {
 
   .student-quote {
     display: flex;
+    flex-direction: row;
     align-items: center;
     gap: 1.5rem;
     background-color: #162340;
